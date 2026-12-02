@@ -42,7 +42,7 @@ fs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||
 if(b.dataset.o!=null){var q=qs[st.u],o=q.options[+b.dataset.o];if(q.answerType==='multi'){var a=(st.a[q.key]||[]).slice();if(a.indexOf(o)>-1)a.splice(a.indexOf(o),1);else if(o==='Nenhuma')a=[o];else{a=a.filter(function(x){return x!=='Nenhuma'});a.push(o)}st.a[q.key]=a}else st.a[q.key]=o;err='';save();render();return}
 if(b.dataset.a==='back'){if(st.stage==='notes'){st.stage='q';st.u=qs.length-1}else if(st.u>0)st.u--;go();return}
 if(b.dataset.a==='next'){if(st.stage==='notes'){st.stage='contact';go();return}var q=qs[st.u],v2=st.a[q.key];
-if(!q.optional&&(q.answerType==='multi'?!(v2&&v2.length):!v2)){err='Escolha uma resposta para continuar.';render();return}
+if(!q.optional&&(q.answerType==='multi'?!(v2&&v2.length):!v2)){return}
 qs=Q();if(st.u<qs.length-1)st.u++;else st.stage='notes';go()}});
 fs.addEventListener('input',function(e){var t=e.target;if(t.dataset.t==='txt'){st.a[Q()[st.u].key]=t.value}else if(t.dataset.t==='other')st.other=t.value;else if(t.dataset.t==='notes'){st.notes=t.value;var n=fs.querySelector('.notes-counter');if(n)n.textContent=t.value.length+'/2000'}else if(t.dataset.c)st.c[t.dataset.c]=t.value;else if(t.id==='consent')st.consent=t.checked;save()});
 fs.addEventListener('change',function(e){if(e.target.id==='consent'){st.consent=e.target.checked;save()}});
