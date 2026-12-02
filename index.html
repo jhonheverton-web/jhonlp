@@ -53,7 +53,7 @@ var fin=function(){sending=false;st.stage='done';go()};
 if(/[?&]test=1/.test(location.search)){fin();return}
 sending=true;err='';render();
 fetch('https://n8n-7nyi.srv1956981.hstgr.cloud/webhook/aviso-jhon-wa',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:L.join('\n')})}).then(function(r){if(!r.ok)throw 0;fin()}).catch(function(){sending=false;err='Não foi possível enviar agora. Verifique sua conexão e tente novamente.';render()})});
-document.querySelectorAll('.js-cta').forEach(function(b){b.addEventListener('click',function(){document.getElementById('avaliacao').scrollIntoView({behavior:'smooth'})})});
+document.querySelectorAll('.js-cta').forEach(function(b){b.addEventListener('click',function(){location.href='https://calendly.com/escalaads/escalaads'})});
 render()})();
 </script>
 
