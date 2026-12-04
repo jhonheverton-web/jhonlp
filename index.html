@@ -1,148 +1,214 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Jhon Heverton | Assessoria para afiliados e donos de corretora</title><meta name="description" content="Estruturo toda a aquisição da sua operação: estratégia, tráfego, criativos, funil, automações e acompanhamento."/><link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high"/>
-<meta property="og:image" content="https://jhon.escalatrack.com/img/hero.jpg">
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Jhon Heverton | Assessoria para afiliados e donos de corretora</title><meta name="description" content="Estruturo toda a aquisição da sua operação: estratégia, tráfego, criativos, funil, automações e acompanhamento."/><meta property="og:image" content="https://jhon.escalatrack.com/img/hero.jpg"><link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#07090d;--card:#10141b;--line:#1f2631;--tx:#e9eef5;--mut:#9aa6b6;--ac:#00d4ff;--ac2:#1f6bff;--red:#ff3b47}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.bar{background:var(--red);color:#fff;text-align:center;font-weight:800;font-size:13px;padding:9px 12px;letter-spacing:.3px}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-.logo{font-weight:900;letter-spacing:.5px;font-size:18px}.logo b{color:var(--ac)}
-.hero{display:grid;gap:28px;padding:18px 0 56px;align-items:center}
-.tag{display:inline-block;border:1px solid var(--red);color:#ffb3b8;background:rgba(255,59,71,.1);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:16px}
-h1{font-size:clamp(30px,7.4vw,54px);line-height:1.08;font-weight:900;letter-spacing:-.8px}
-h1 em{font-style:normal;color:var(--ac)}
-h2{font-size:clamp(25px,6vw,40px);line-height:1.15;font-weight:900;letter-spacing:-.5px}
-.sub{color:var(--mut);font-size:clamp(16px,4.2vw,19px);margin-top:16px}
-.sub b{color:var(--tx)}
-.btn{display:block;width:100%;text-align:center;background:linear-gradient(90deg,var(--ac2),var(--ac));color:#001018;font-weight:900;font-size:17px;padding:18px 20px;border-radius:14px;text-decoration:none;margin-top:24px;box-shadow:0 10px 30px rgba(0,212,255,.25);animation:pulse 2.2s infinite}
-.btn small{display:block;font-weight:700;font-size:12px;opacity:.8;margin-top:2px}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
-.note{color:var(--mut);font-size:13px;text-align:center;margin-top:10px}
-.photo{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);max-width:430px;margin:0 auto;width:100%}
-.photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
-.photo .badge{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(7,9,13,.82);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px}
-.photo .badge b{color:var(--ac)}
-section{padding:56px 0;border-top:1px solid var(--line)}
-.kick{color:var(--ac);font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
-.lead{color:var(--mut);margin-top:12px;font-size:17px}
-.grid{display:grid;gap:14px;margin-top:28px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{font-size:18px;margin-bottom:6px}
-.card p{color:var(--mut);font-size:15px}
-.card .ic{font-size:24px;margin-bottom:8px}
-.pain .card{border-left:3px solid var(--red)}
-.vs{display:grid;gap:14px;margin-top:26px}
-.vs .card:first-child{opacity:.85}
-.vs .card:last-child{border-color:var(--ac);box-shadow:0 0 0 1px rgba(0,212,255,.25) inset}
-.vs ul{list-style:none;margin-top:8px}.vs li{padding:6px 0;color:var(--mut);font-size:15px}
-.big{font-size:19px;font-weight:800;margin-top:26px}
-.big em{font-style:normal;color:var(--ac)}
-.steps{counter-reset:s}
-.steps .card{position:relative;padding-left:62px}
-.steps .card:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;background:var(--ac);color:#001018;font-weight:900;display:grid;place-items:center}
-.scar{background:linear-gradient(135deg,rgba(255,59,71,.14),rgba(31,107,255,.12));border:1px solid var(--red);border-radius:18px;padding:24px;margin-top:6px;text-align:center}
-.scar b{color:#ffb3b8}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:10px}
-summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:10px}
-summary:after{content:"+";color:var(--ac);font-size:22px;line-height:1}
+:root{--o:#ff6a00;--o2:#ff8a3d;--bk:#000;--cr:#faf8f4;--g:#a9a9a9;--ln:#2a2a2a}
+body{font-family:"Rethink Sans",system-ui,sans-serif;background:#000;color:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+/* ticker */
+.tk{background:#000;border-bottom:1px solid #1b1b1b;overflow:hidden;white-space:nowrap;font:500 13px "Fira Code",monospace;padding:10px 0}
+.tk div{display:inline-block;animation:tk 40s linear infinite}
+.tk span{margin:0 26px;color:#cfcfcf}.tk .u{color:#22c55e}.tk .d{color:#ef4444}
+@keyframes tk{to{transform:translateX(-50%)}}
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 90% at 0% 100%,#3a1a06 0%,#0b0b0b 45%,#000 100%);overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;top:0;bottom:0;width:90px;background:linear-gradient(180deg,var(--o),#c24f00);opacity:.95}
+.hero:before{right:34%}.hero:after{right:6%;width:110px}
+.hero .w{position:relative;z-index:2;display:grid;gap:30px;padding-top:34px;padding-bottom:40px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:26px;letter-spacing:-.5px}
+.lg{width:44px;height:44px;border:3px solid var(--o);border-radius:12px;display:grid;place-items:center;position:relative}
+.lg i{display:block;width:6px;background:var(--o);border-radius:3px;position:absolute;bottom:9px}
+.lg i:nth-child(1){height:12px;left:9px}.lg i:nth-child(2){height:18px;left:16px}.lg i:nth-child(3){height:24px;left:23px}
+h1{font-size:clamp(32px,7.6vw,52px);line-height:1.08;font-weight:700;letter-spacing:-1.6px;margin-top:26px;max-width:640px}
+.hero p.s{color:#e5e5e5;font-size:clamp(16px,4vw,19px);line-height:1.5;margin-top:18px;max-width:520px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(90deg,#ff7a3d,#ff5a3c);color:#fff;font-weight:800;font-size:15px;letter-spacing:.3px;text-transform:uppercase;text-decoration:none;padding:20px 36px;border-radius:999px;margin-top:28px;box-shadow:0 12px 34px rgba(255,106,0,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn svg{width:20px;height:20px}
+.ph{position:relative;max-width:460px;width:100%;justify-self:center}
+.ph img{display:block;width:100%;border-radius:26px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;box-shadow:0 30px 80px rgba(0,0,0,.6);border:1px solid #333}
+.ph .chip{position:absolute;left:-10px;bottom:28px;background:#0b0b0b;border:1px solid #333;border-radius:16px;padding:12px 16px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.ph .chip b{color:var(--o)}
+.ph .ic{position:absolute;right:-14px;top:30px;width:74px;height:74px;border:5px solid var(--o);border-radius:18px;background:#000;transform:rotate(-12deg);display:grid;place-items:center}
+.ph .ic .lg{border:0;width:44px;height:44px}
+/* pill */
+.pill{display:inline-flex;align-items:center;gap:6px;background:#222;color:#fff;border-radius:999px;padding:7px 14px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.4px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--o)}
+.pill.o{background:var(--o)}.pill.o:before{background:#fff}
+/* cenas */
+.cr{background:var(--cr);color:#111;padding:70px 0 80px}
+.ctr{text-align:center}
+h2{font-size:clamp(28px,6.4vw,50px);line-height:1.08;letter-spacing:-1.6px;font-weight:400;margin-top:18px}
+h2 b{font-weight:800}
+.g2{display:grid;gap:22px;margin-top:44px}
+.cd{position:relative;background:#000;color:#fff;border-radius:22px;padding:32px 30px 0;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.cd:after{content:"";position:absolute;right:-40px;bottom:-40px;width:200px;height:200px;background:radial-gradient(circle,var(--o) 0%,rgba(255,106,0,0) 70%);opacity:.75;pointer-events:none}
+.cd h3{font-size:clamp(23px,5vw,30px);font-weight:500;line-height:1.1;letter-spacing:-.6px}
+.cd p{color:#d6d6d6;font-size:17px;line-height:1.45;margin-top:12px}
+.mk{position:relative;z-index:1;margin:26px 0 0;background:#0d0f12;border:1px solid #2b2f36;border-bottom:0;border-radius:14px 14px 0 0;padding:18px;font-size:13px;min-height:190px}
+.mk .hd{display:flex;justify-content:space-between;color:#8b929c;font-size:11px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #1d2026;color:#cfd4da}
+.r{color:#ef4444;font-weight:700}.gn{color:#22c55e;font-weight:700}
+.alert{margin:6px auto 0;max-width:260px;background:#15171b;border:1px solid #333;border-radius:12px;padding:16px;text-align:center}
+.alert .t{width:30px;height:30px;margin:0 auto 8px;background:#ef4444;clip-path:polygon(50% 0,100% 100%,0 100%);display:grid;place-items:end center;color:#fff;font-weight:900;font-size:14px}
+.alert b{display:block;font-size:14px}.alert small{color:#8b929c;font-size:12px;display:block;margin-top:4px}
+.alert .bt{margin-top:10px;border:1px solid #ef4444;color:#ef4444;border-radius:6px;padding:6px;font-size:12px}
+.bub{max-width:80%;border-radius:12px;padding:9px 12px;margin:6px 0;font-size:13px}
+.bub.me{background:#1f3b2c;margin-left:auto;color:#d9fbe5}.bub.th{background:#1d2026;color:#cfd4da}
+.seen{text-align:right;color:#6b7280;font-size:11px}
+.todo div{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #1d2026;color:#cfd4da}
+.todo i{width:16px;height:16px;border:2px solid #444;border-radius:4px;flex:none}
+.todo .late{margin-left:auto;color:#ef4444;font-size:11px;font-weight:700}
+/* dono */
+.dn{display:grid;background:#000;overflow:hidden}
+.dn .im{position:relative;min-height:380px;background:#0a0a0a}
+.dn .im:before{content:"";position:absolute;left:8%;top:0;bottom:0;width:38%;background:linear-gradient(180deg,var(--o),#b94a00)}
+.dn .im img{position:absolute;inset:40px 10% 0 22%;width:68%;height:calc(100% - 40px);object-fit:cover;object-position:center 25%;border-radius:22px 22px 0 0;border:1px solid #333;filter:contrast(1.05)}
+.dn .tx{padding:60px 24px}
+.dn h2{text-align:left;font-weight:700;font-size:clamp(28px,5.6vw,40px);letter-spacing:-1px}
+.dn p{color:#e5e5e5;font-size:16px;line-height:1.5;margin-top:16px;max-width:520px}
+.dn .hl{font-size:clamp(20px,4.4vw,24px);font-weight:600;color:#fff;line-height:1.2;margin-top:22px}
+.dn hr{border:0;border-top:1px solid #333;margin:26px 0;max-width:420px}
+.dn .end{font-weight:800;font-size:18px;margin-top:18px}
+/* diferença */
+.df{padding:80px 0;background:#000}
+.df .sub{color:#d6d6d6;margin-top:14px;font-size:16px}
+.bc{position:relative;border:1px solid #333;border-radius:26px;padding:34px 30px;background:radial-gradient(90% 120% at 100% 0%,rgba(255,106,0,.55) 0%,rgba(255,106,0,0) 45%),#000;overflow:hidden}
+.bc .tg{display:inline-block;border:1px solid #444;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:700;text-transform:uppercase}
+.bc h3{font-size:clamp(28px,6vw,40px);font-weight:400;color:#cfcfcf;margin-top:20px;letter-spacing:-1px;line-height:1.1}
+.bc p{color:#e5e5e5;margin-top:14px;font-size:16px;line-height:1.5;max-width:360px}
+.gd{display:grid;gap:22px;margin-top:22px}
+.big{display:grid;gap:26px;align-items:center;margin-top:44px}
+.dash{background:#0d0f12;border:1px solid #2b2f36;border-radius:16px;padding:16px;font-size:12px}
+.dash .k{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.dash .k div{background:#15181d;border-radius:10px;padding:10px}.dash .k small{color:#8b929c;display:block;font-size:10px;text-transform:uppercase}.dash .k b{font-size:16px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:90px;padding-top:6px}
+.bars i{flex:1;background:linear-gradient(180deg,var(--o),#7a3300);border-radius:4px 4px 0 0}
+.flow{display:flex;flex-direction:column;gap:8px;margin-top:20px}
+.flow div{display:flex;align-items:center;gap:10px;background:#111;border:1px solid #2b2b2b;border-radius:12px;padding:12px 14px;font-size:14px}
+.flow span{width:28px;height:28px;border-radius:8px;background:var(--o);display:grid;place-items:center;font-weight:800;font-size:13px;flex:none}
+/* tres */
+.tr{padding:30px 0 70px;background:#000}
+.tr h2{font-weight:500}
+.lst{max-width:760px;margin:40px auto 0;display:grid;gap:18px}
+.it{display:flex;gap:22px;align-items:center;border:1px solid #444;border-radius:18px;padding:24px 26px;background:#0a0a0a}
+.it .n{width:58px;height:58px;border-radius:50%;flex:none;background:radial-gradient(circle at 30% 30%,#ff8a3d,#c24f00);display:grid;place-items:center;font-weight:800;font-size:20px;box-shadow:0 0 0 4px rgba(255,106,0,.15)}
+.it p{font-size:17px;line-height:1.45;color:#eee}
+.it p b{color:#fff}
+.rec{max-width:620px;margin:50px auto 0;color:#e5e5e5;font-size:17px;line-height:1.5}
+/* faq */
+.fq{background:var(--cr);color:#111;padding:80px 0}
+.fq .gr{display:grid;gap:30px}
+.fq .kk{color:var(--o);font-weight:800;font-size:13px;letter-spacing:1px}
+.fq h2{text-align:left;font-weight:700;margin-top:8px}
+.fq .ds{color:#333;margin-top:14px;font-size:16px;max-width:300px}
+details{border-bottom:1px solid #ddd;padding:22px 0}
+summary{list-style:none;cursor:pointer;font-size:19px;color:#222;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--o);font-size:24px;line-height:1;flex:none}
 details[open] summary:after{content:"–"}
-details p{color:var(--mut);margin-top:10px;font-size:15px}
-footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mut);font-size:13px;text-align:center}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:none}
-.sticky .btn{margin:0;animation:none;padding:15px}
-@media(max-width:899px){.sticky{display:block}}
-@media(min-width:900px){.hero{grid-template-columns:1.15fr .85fr;padding:40px 0 80px}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}.vs{grid-template-columns:1fr 1fr}.btn{display:inline-block;width:auto;min-width:380px}footer{padding-bottom:30px}}
-</style></head>
-<body>
-<div class="bar">🚨 Apenas 5 novas operações por mês</div>
-<div class="wrap">
-<header class="top"><div class="logo">ESCALA <b>ADS</b></div><div style="color:var(--mut);font-size:13px">Jhon Heverton</div></header>
+details p{color:#555;margin-top:12px;font-size:16px;line-height:1.55}
+/* final */
+.fn{background:radial-gradient(80% 120% at 50% 120%,#5a2606 0%,#0b0b0b 55%,#000 100%);padding:90px 0;text-align:center}
+.fn h2{font-weight:700}
+.fn p{color:#e5e5e5;max-width:600px;margin:18px auto 0;font-size:17px;line-height:1.5}
+.scar{display:inline-block;margin-top:22px;border:1px solid var(--o);color:#ffb37f;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700}
+footer{background:#000;border-top:1px solid #1b1b1b;padding:34px 0 120px;color:#8a8a8a;font-size:13px;text-align:center;line-height:1.7}
+.stk{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;display:none}
+.stk .btn{width:100%;margin:0;padding:17px}
+@media(max-width:899px){.stk{display:block}.hero:before{right:-20px;width:70px}.hero:after{display:none}.btn{width:100%}}
+@media(min-width:900px){
+.hero .w{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:40px;padding-bottom:70px;min-height:640px}
+.g2{grid-template-columns:1fr 1fr}
+.dn{grid-template-columns:1fr 1fr}.dn .im{min-height:640px}.dn .tx{padding:90px 60px;align-self:center}
+.big{grid-template-columns:.9fr 1.1fr}
+.gd{grid-template-columns:1fr 1fr}
+.fq .gr{grid-template-columns:.8fr 1.2fr}
+footer{padding-bottom:34px}}
+</style></head><body>
+<div class="tk"><div><span>EUR/USD <b class="u">▲ 1.0842</b></span><span>BTC/USD <b class="d">▼ 61,204</b></span><span>GOLD <b class="u">▲ 2,381.4</b></span><span>GBP/USD <b class="u">▲ 1.2705</b></span><span>USD/JPY <b class="d">▼ 156.12</b></span><span>ETH/USD <b class="u">▲ 3,412.8</b></span><span>EUR/USD <b class="u">▲ 1.0842</b></span><span>BTC/USD <b class="d">▼ 61,204</b></span><span>GOLD <b class="u">▲ 2,381.4</b></span><span>GBP/USD <b class="u">▲ 1.2705</b></span><span>USD/JPY <b class="d">▼ 156.12</b></span><span>ETH/USD <b class="u">▲ 3,412.8</b></span></div></div>
 
-<div class="hero">
+<section class="hero"><div class="w">
 <div>
-<span class="tag">🚨 Afiliado ou dono de corretora</span>
-<h1>Eu estruturo <em>toda a aquisição</em> da sua operação. Você só escala.</h1>
-<p class="sub"><b>Estratégia, tráfego, criativos, funil, automações e acompanhamento.</b> Seja pra começar do zero com estrutura profissional ou pra escalar o que já está rodando.</p>
-<a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Quero falar diretamente com o Jhon<small>Conversa de 10 minutos, sem compromisso</small></a>
-<p class="note">⚡ Você fala comigo, não com um robô nem com um estagiário.</p>
+<div class="logo"><span class="lg"><i></i><i></i><i></i></span>Escala Ads</div>
+<h1>Afiliado ou dono de corretora: eu estruturo toda a aquisição da sua operação.</h1>
+<p class="s">Estratégia, tráfego, criativos, funil, automações e acompanhamento. Seja pra começar do zero com estrutura profissional ou pra escalar o que já está rodando.</p>
+<a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Falar diretamente comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
-<div class="photo"><img src="img/hero.jpg" alt="Jhon Heverton" width="1080" height="1440" fetchpriority="high"><div class="badge"><b>Jhon Heverton</b> · Fundador da Escala Ads<br>Aquisição pra operações de opções binárias e iGaming</div></div>
-</div>
-</div>
+<div class="ph"><img src="img/hero.jpg" alt="Jhon Heverton" width="1080" height="1440" fetchpriority="high"><div class="ic"><span class="lg"><i></i><i></i><i></i></span></div><div class="chip"><b>Jhon Heverton</b><br>Fundador da Escala Ads</div></div>
+</div></section>
 
-<section class="pain"><div class="wrap">
-<div class="kick">Cenas frequentes</div>
-<h2>Você conhece essas situações, mesmo que nunca tenha contado pra ninguém.</h2>
-<div class="grid c2">
-<div class="card"><h3>🔥 Tráfego que só queima dinheiro</h3><p>Você coloca verba todo dia, o clique chega, mas o lead que deposita não vem. No fim do mês, a conta não fecha.</p></div>
-<div class="card"><h3>🚫 Conta caindo e criativo reprovado</h3><p>Quando a campanha começa a rodar, a conta cai ou o anúncio é reprovado. Começa tudo do zero de novo.</p></div>
-<div class="card"><h3>👻 Lead que entra e some</h3><p>Sem funil, sem remarketing e sem ninguém puxando, o lead esfria em minutos e vai depositar em outro lugar.</p></div>
-<div class="card"><h3>🧩 Você fazendo tudo sozinho</h3><p>Anúncio, live, suporte, planilha e cobrança, tudo nas suas costas. Não sobra tempo pra fazer a operação crescer.</p></div>
+<section class="cr"><div class="w">
+<div class="ctr"><span class="pill">Cenas frequentes</span>
+<h2>Você conhece essas situações, mesmo<br>que <b>nunca tenha contado para ninguém.</b></h2></div>
+<div class="g2">
+<div class="cd"><h3>Tráfego que só queima dinheiro</h3><p>Você coloca verba todo dia, o clique chega, mas o lead que deposita não vem. No fim do mês, a conta não fecha.</p>
+<div class="mk"><div class="hd"><span>Gerenciador de anúncios</span><span>Hoje</span></div><div class="row"><span>Valor usado</span><span>R$ 1.240,00</span></div><div class="row"><span>Cliques no link</span><span>2.318</span></div><div class="row"><span>Leads qualificados</span><span class="r">0</span></div><div class="row" style="border:0"><span>Custo por FTD</span><span class="r">—</span></div></div></div>
+<div class="cd"><h3>Conta caindo, criativo reprovado</h3><p>Quando a campanha finalmente começa a rodar, a conta cai ou o anúncio é reprovado. E começa tudo do zero.</p>
+<div class="mk"><div class="alert"><div class="t">!</div><b>Conta de anúncios desativada</b><small>Seus anúncios pararam de ser veiculados.</small><div class="bt">Solicitar análise</div></div></div></div>
+<div class="cd"><h3>O lead que entra e some</h3><p>Sem funil, sem remarketing e sem ninguém puxando, o lead esfria em minutos e vai depositar em outro lugar.</p>
+<div class="mk"><div class="hd"><span>Conversa</span><span>visto por último ontem</span></div><div class="bub th">Oi, vi o anúncio, como funciona?</div><div class="bub me">Oi! Te explico agora 👇</div><div class="bub me">Conseguiu ver o link?</div><div class="bub me">Ainda tem interesse?</div><div class="seen">✓✓ visualizada · sem resposta</div></div></div>
+<div class="cd"><h3>Você fazendo tudo sozinho</h3><p>Anúncio, live, suporte, planilha e cobrança, tudo nas suas costas. Não sobra tempo pra fazer a operação crescer.</p>
+<div class="mk todo"><div class="hd"><span>Hoje</span><span>8 pendências</span></div><div><i></i>Subir criativos novos<span class="late">atrasado</span></div><div><i></i>Responder leads do grupo<span class="late">atrasado</span></div><div><i></i>Conferir gasto x depósitos</div><div><i></i>Fazer a live das 20h</div><div><i></i>Montar remarketing</div></div></div>
 </div>
 </div></section>
 
-<section><div class="wrap">
-<div class="kick">Amador x Estruturado</div>
-<h2>É só olhar como as maiores operações funcionam. Tem quem improvisa e tem quem tem estrutura.</h2>
-<div class="vs">
-<div class="card"><h3>❌ Operação no improviso</h3><ul><li>Tráfego no achismo, sem rastreio de onde vem o FTD</li><li>Um criativo só, rodando até morrer</li><li>Lead jogado no grupo sem funil</li><li>Depende de você pra tudo</li></ul></div>
-<div class="card"><h3>✅ Operação com estrutura</h3><ul><li>Estratégia e tráfego com dado real, sabendo o custo de cada lead</li><li>Criativos novos testados toda semana</li><li>Funil automático com remarketing 24h</li><li>Acompanhamento diário de quem escala operação</li></ul></div>
+<section class="dn">
+<div class="im"><img src="img/hero.jpg" alt="Jhon Heverton" loading="lazy"></div>
+<div class="tx"><span class="pill o">Amador x estruturado</span>
+<h2 style="margin-top:20px">É só olhar como as grandes operações funcionam. Tem quem improvisa e tem quem tem estrutura.</h2>
+<p>Quem improvisa coloca verba no achismo, roda um criativo até morrer e joga o lead no grupo torcendo pra depositar.</p>
+<p>Quem tem estrutura sabe quanto custa cada lead, testa criativo toda semana e tem funil trabalhando 24 horas.</p>
+<p class="hl">A mesma verba que hoje some no improviso pode virar escala com uma simples decisão.</p>
+<hr>
+<p>Você não precisa aprender tudo do zero. Só precisa colocar a sua operação dentro de uma estrutura que já funciona. A partir daí, você para de apagar incêndio e começa a escalar.</p>
+<p class="end">A Escala Ads existe pra isso.</p></div>
+</section>
+
+<section class="df"><div class="w">
+<div class="ctr"><span class="pill o">Diferença</span>
+<h2 style="font-weight:700">A diferença entre uma operação que escala<br>e uma que vive de onda</h2><p class="sub">Está no que existe por trás dos bastidores: quem estrutura toda a aquisição.</p></div>
+<div class="bc big"><div><span class="tg">Estratégia &amp; tráfego</span><h3>Aquisição com dado real</h3><p>Plano de escala da sua operação e campanhas otimizadas todo dia, sabendo exatamente quanto custa cada lead e cada FTD.</p></div>
+<div class="dash"><div class="k"><div><small>Gasto</small><b>R$ —</b></div><div><small>Leads</small><b>—</b></div><div><small>Custo/lead</small><b style="color:var(--o)">R$ —</b></div></div><div class="bars"><i style="height:30%"></i><i style="height:42%"></i><i style="height:38%"></i><i style="height:55%"></i><i style="height:61%"></i><i style="height:58%"></i><i style="height:74%"></i><i style="height:80%"></i><i style="height:92%"></i></div></div></div>
+<div class="gd">
+<div class="bc"><span class="tg">Criativos</span><h3>Anúncios que param o dedo</h3><p>Criativos novos testados em volume toda semana pra achar o vencedor rápido.</p></div>
+<div class="bc"><span class="tg">Funil &amp; automações</span><h3>Do clique ao depósito</h3><p>LP, grupo e bot no Telegram e WhatsApp, com remarketing automático e rastreio de cada lead.</p>
+<div class="flow"><div><span>1</span>Anúncio</div><div><span>2</span>LP / grupo</div><div><span>3</span>Bot + remarketing 24h</div><div><span>4</span>Depósito rastreado</div></div></div>
 </div>
-<p class="big">Você não precisa aprender tudo do zero. Só precisa colocar a sua operação <em>dentro de uma estrutura que já funciona</em>.</p>
+<div class="bc" style="margin-top:22px"><span class="tg">Acompanhamento</span><h3>Eu do seu lado, todo dia</h3><p>Painel com gasto, leads e custo por resultado, e acompanhamento de perto pra ajustar a rota antes do dinheiro escapar.</p></div>
 </div></section>
 
-<section><div class="wrap">
-<div class="kick">O que eu estruturo pra você</div>
-<h2>A aquisição completa, do anúncio até o depósito.</h2>
-<div class="grid c3 steps">
-<div class="card"><h3>Estratégia</h3><p>Plano de escala da sua operação: oferta, público, verba e metas de custo por lead e FTD.</p></div>
-<div class="card"><h3>Tráfego</h3><p>Campanhas montadas e otimizadas todo dia, com estrutura de contas pra não depender de uma só.</p></div>
-<div class="card"><h3>Criativos</h3><p>Anúncios que param o dedo, testados em volume pra achar o vencedor rápido.</p></div>
-<div class="card"><h3>Funil</h3><p>LP, grupo e bot no Telegram/WhatsApp levando o lead do clique até o depósito.</p></div>
-<div class="card"><h3>Automações</h3><p>Remarketing automático, rastreio de cada lead e CRM pra ninguém escapar.</p></div>
-<div class="card"><h3>Acompanhamento</h3><p>Painel com gasto, leads e custo por resultado, e eu do seu lado ajustando a rota.</p></div>
+<section class="tr"><div class="w">
+<h2 class="ctr">Essa estrutura foi pensada<br>para três tipos de pessoas.</h2>
+<div class="lst">
+<div class="it"><div class="n">01</div><p>Quem é <b>afiliado</b>, já traz lead, já sabe o que converte e quer parar de travar sempre no mesmo volume.</p></div>
+<div class="it"><div class="n">02</div><p>Quem é <b>dono de corretora ou casa</b> e precisa de aquisição constante de afiliados, experts e jogadores.</p></div>
+<div class="it"><div class="n">03</div><p>Quem está <b>começando do zero</b> e quer entrar do jeito certo, com estrutura profissional desde o primeiro dia.</p></div>
 </div>
-<a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Quero essa estrutura na minha operação</a>
+<p class="rec ctr">Se você se reconheceu em qualquer uma das três, o próximo passo é simples: uma conversa de 10 minutos comigo pra entender se faz sentido pra você agora.</p>
+<div class="ctr"><a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Quero essa estrutura <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div></section>
 
-<section><div class="wrap">
-<div class="kick">Pra quem é</div>
-<h2>Essa assessoria foi pensada pra três tipos de pessoa.</h2>
-<div class="grid c3">
-<div class="card"><div class="ic">📈</div><h3>Afiliado</h3><p>Já traz lead, já sabe o que converte e quer parar de travar no mesmo volume.</p></div>
-<div class="card"><div class="ic">🏦</div><h3>Dono de corretora ou casa</h3><p>Tem a plataforma e precisa de aquisição constante de afiliados, experts e jogadores.</p></div>
-<div class="card"><div class="ic">🚀</div><h3>Quem está começando</h3><p>Quer entrar do jeito certo, com estrutura profissional desde o primeiro dia, sem queimar verba aprendendo.</p></div>
-</div>
-<p class="big">Se você se reconheceu em qualquer um dos três, o próximo passo é simples: <em>10 minutos de conversa comigo</em>.</p>
-</div></section>
-
-<section><div class="wrap">
-<div class="scar"><h2>Só 5 operações novas por mês</h2><p class="lead">Eu acompanho cada operação de perto. Por isso as vagas são limitadas. <b>Quando fecha, só no mês seguinte.</b></p>
-<a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Garantir minha conversa agora</a></div>
-</div></section>
-
-<section><div class="wrap">
-<div class="kick">FAQ</div>
-<h2>Perguntas frequentes</h2>
+<section class="fq"><div class="w gr">
+<div><div class="kk">FAQ</div><h2>Perguntas frequentes</h2><p class="ds">Antes de falar comigo, talvez essas respostas já ajudem.</p></div>
+<div>
 <details><summary>Funciona pra quem está começando do zero?</summary><p>Sim. Você já começa com estratégia, tráfego, criativos e funil montados do jeito profissional, sem perder meses e verba testando sozinho.</p></details>
 <details><summary>Já tenho operação rodando. Faz sentido pra mim?</summary><p>É o caso ideal. A gente olha o que já funciona, corrige o que está vazando e monta a estrutura pra escalar sem quebrar.</p></details>
 <details><summary>Trabalha com opções binárias e iGaming?</summary><p>Sim. A Escala Ads é focada em aquisição pra operações de opções binárias, trading e iGaming.</p></details>
-<details><summary>Quanto custa?</summary><p>Depende do momento e do tamanho da sua operação. Na conversa eu entendo seu cenário e te passo o formato que faz sentido.</p></details>
-<details><summary>Não tenho tempo agora.</summary><p>A conversa leva 10 minutos e é sem compromisso. Você sai dela sabendo exatamente o que está travando a sua escala.</p></details>
+<details><summary>Quanto custa?</summary><p>Depende do momento e do tamanho da sua operação. Na conversa eu entendo o seu cenário e te passo o formato que faz sentido.</p></details>
+<details><summary>Eu não tenho tempo agora.</summary><p>A conversa leva 10 minutos e é sem compromisso. Você sai dela sabendo o que está travando a sua escala.</p></details>
 <details><summary>Já tentei com outra agência e não funcionou.</summary><p>Na maioria das vezes faltou rastreio, funil ou acompanhamento de perto. É exatamente isso que eu estruturo.</p></details>
+</div></div></section>
+
+<section class="fn"><div class="w">
+<span class="pill o">Sem compromisso</span>
+<h2 style="margin-top:18px">Você não precisa decidir nada agora.</h2>
+<p>Só precisa dar o próximo passo: escolher um horário e falar diretamente comigo. Seja pra começar do zero ou pra escalar o que já está rodando.</p>
+<a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Falar diretamente comigo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><br>
+<span class="scar">🚨 Apenas 5 novas operações por mês</span>
 </div></section>
 
-<section><div class="wrap" style="text-align:center">
-<div class="kick">Sem compromisso</div>
-<h2>Você não precisa decidir nada agora.</h2>
-<p class="lead">Só precisa dar o próximo passo: escolher um horário e falar diretamente comigo. Seja pra começar do zero ou pra escalar o que já roda.</p>
-<a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Falar diretamente com o Jhon<small>Escolha o melhor horário pra você</small></a>
-</div></section>
-
-<footer><div class="wrap">Escala Ads · CNPJ 32.046.515/0001-19<br>© 2026 Todos os direitos reservados. Resultados variam de operação pra operação; não há garantia de ganhos.</div></footer>
-<div class="sticky"><a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Quero falar com o Jhon →</a></div>
+<footer><div class="w">Escala Ads · CNPJ 32.046.515/0001-19<br>© 2026 Todos os direitos reservados.<br>Resultados variam de operação pra operação. Não há promessa de ganhos.</div></footer>
+<div class="stk"><a class="btn js-cta" href="https://calendly.com/escalaads/jhondotrafego" target="_blank" rel="noreferrer">Falar diretamente comigo →</a></div>
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1449100090668675');fbq('track','PageView');</script>
